@@ -1,0 +1,20 @@
+# Compiled binary
+market_flow
+tune
+tune2
+tune3
+tune4
+tune5
+
+# Generated output
+anomaly_report.csv
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Build artifacts
+*.o
+*.out
